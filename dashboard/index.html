@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1020">
+    <meta name="description" content="A Python LeetCode practice portfolio and progress dashboard.">
+    <title>LeetCode Practice Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Portfolio home">
+          <span class="brand-mark">&lt;/&gt;</span>
+          <span>CODE<span class="brand-muted">LOG</span></span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#overview">Overview</a>
+          <a href="#progress">Progress</a>
+          <a href="#problems">Problems</a>
+        </nav>
+        <a class="top-link" id="repo-link" href="#">View repository <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <main>
+        <section class="hero" id="overview">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="status-dot"></span> PERSONAL LEARNING JOURNAL</p>
+            <h1>Small steps.<br><span>Stronger algorithms.</span></h1>
+            <p class="hero-description">A structured record of my problem-solving practice — built with Python, tested locally, and documented one solution at a time.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#problems">Explore solutions <span aria-hidden="true">↓</span></a>
+              <a class="button button-secondary" id="leetcode-link" href="#">LeetCode profile <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="honesty-note"><span aria-hidden="true">ⓘ</span> Local solutions are not LeetCode submissions. Acceptance is tracked only after a real submission.</p>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+            <div class="code-card">
+              <div class="code-card-head"><span></span><span></span><span></span><b>solution.py</b></div>
+              <div class="code-lines">
+                <p><i>01</i> <span class="code-purple">class</span> <span class="code-yellow">Solution</span>:</p>
+                <p><i>02</i> &nbsp;&nbsp;<span class="code-purple">def</span> <span class="code-blue">keep_learning</span>(self):</p>
+                <p><i>03</i> &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-purple">return</span> <span class="code-green">"one problem at a time"</span></p>
+                <p><i>04</i></p>
+                <p><i>05</i> <span class="code-comment"># practice → understand → repeat</span></p>
+              </div>
+              <div class="code-card-foot"><span class="terminal-dot"></span> ready to practice <span class="cursor"></span></div>
+            </div>
+            <div class="float-chip chip-a">⌘ &nbsp; PYTHON 3</div>
+            <div class="float-chip chip-b"><span>✦</span> KEEP GOING</div>
+          </div>
+        </section>
+
+        <section class="stats-grid" aria-label="Portfolio statistics">
+          <article class="stat-card">
+            <span class="stat-label">SOLUTIONS IMPLEMENTED</span>
+            <div class="stat-value" id="implemented-count">0</div>
+            <span class="stat-caption">with local test cases</span>
+            <span class="stat-icon icon-code">&lt;/&gt;</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-label">EASY PROBLEMS</span>
+            <div class="stat-value" id="easy-count">0</div>
+            <span class="stat-caption">across all topics</span>
+            <span class="stat-icon icon-easy">↗</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-label">MEDIUM PROBLEMS</span>
+            <div class="stat-value" id="medium-count">0</div>
+            <span class="stat-caption">across all topics</span>
+            <span class="stat-icon icon-medium">◉</span>
+          </article>
+          <article class="stat-card stat-card-accent">
+            <span class="stat-label">ACCEPTED ON LEETCODE</span>
+            <div class="stat-value" id="accepted-count">0</div>
+            <span class="stat-caption">update after real submissions</span>
+            <span class="stat-icon icon-accepted">✓</span>
+          </article>
+        </section>
+
+        <section class="content-section progress-section" id="progress">
+          <div class="section-heading">
+            <div><p class="eyebrow">THE BIG PICTURE</p><h2>Topic progress<span class="heading-dot">.</span></h2></div>
+            <span class="section-meta">LOCAL IMPLEMENTATIONS</span>
+          </div>
+          <div class="progress-layout">
+            <div class="topic-list" id="topic-progress"></div>
+            <aside class="progress-note">
+              <div class="note-icon">✳</div>
+              <p class="note-label">A NOTE ON PROGRESS</p>
+              <h3>Progress is<br>built by showing up.</h3>
+              <p>Bars reflect solutions implemented in this repository, not LeetCode acceptance. Keep practicing, then update the tracker with your actual results.</p>
+              <a href="../PROGRESS.md">Open progress tracker <span aria-hidden="true">↗</span></a>
+            </aside>
+          </div>
+        </section>
+
+        <section class="content-section problems-section" id="problems">
+          <div class="section-heading">
+            <div><p class="eyebrow">THE PRACTICE SET</p><h2>Problem library<span class="heading-dot">.</span></h2></div>
+            <label class="filter-wrap">
+              <span class="sr-only">Filter problems</span>
+              <select id="topic-filter" aria-label="Filter problems by topic">
+                <option value="all">All topics</option>
+              </select>
+            </label>
+          </div>
+          <div class="problem-table-wrap">
+            <table class="problem-table">
+              <thead><tr><th>PROBLEM</th><th>TOPIC</th><th>DIFFICULTY</th><th>LOCAL STATUS</th><th></th></tr></thead>
+              <tbody id="problem-list"></tbody>
+            </table>
+          </div>
+          <p class="mobile-hint">Swipe horizontally to see all columns <span aria-hidden="true">→</span></p>
+        </section>
+      </main>
+      <footer class="footer">
+        <a class="brand" href="#"><span class="brand-mark">&lt;/&gt;</span><span>CODE<span class="brand-muted">LOG</span></span></a>
+        <p>Built with curiosity &amp; Python <span class="footer-heart">♥</span></p>
+        <span class="footer-year">ACTIVITY 7 · LEARNING IN PUBLIC</span>
+      </footer>
+    </div>
+  </body>
+</html>
