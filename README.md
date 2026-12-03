@@ -2,10 +2,10 @@
 
 A beginner-friendly collection of Python solutions, local test cases, and concise complexity notes for the Activity 7 LeetCode practice assignment. Each solution includes a LeetCode-compatible `Solution` class and a small local test runner that prints expected and actual results.
 
-> **Student:** `[Your Name]`  
-> **Roll number:** `[Your Roll Number]`  
+> **Student:** `[Sameer Ali]`  
+> **Roll number:** `[R26EF832]`  
 > **LeetCode profile:** [Add your profile URL](https://leetcode.com/)  
-> **GitHub profile:** [Add your profile URL](https://github.com/)
+> **GitHub profile:** [Sameer-7225](https://github.com/)
 
 ## Project objectives
 
